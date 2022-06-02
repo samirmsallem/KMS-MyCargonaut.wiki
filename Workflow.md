@@ -40,6 +40,10 @@ Die Issues kann man auch zur Diskussion nutzen falls auf dem Weg Fragen enstehen
 
 ## Nocode
 
-Wie bei Code nur das falls keine Dokumente erzeugt werden die im Repo landen, sonst nur Schritte 1,6,7,8
+Wie bei Code nur das falls keine Dokumente erzeugt werden die im Repo landen folgendes :
+
+1. Das Issue auswählen und sich als Asignee eintragen
+2. Arbeit erledigen
+3. Um ein "Review" zu beantragen einen Kommentar verfassen mit @ and den gewünschten Reviewer. Bsp : " @Artorin
 
 `work in progress`
