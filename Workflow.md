@@ -1,7 +1,7 @@
 # Issues anlegen
 
 Beschreibung auf deutsch, kurz halten und passende Label vergeben.
-Formatierung 
+Formatierung ist wichtig für die Lesbarkeit, passende Screenshots bei Bugs sind auch sehr hilfreich.
 
 
 ## Code
