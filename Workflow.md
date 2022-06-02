@@ -1,7 +1,8 @@
 # Issues anlegen
 
-Beschreibung auf deutsch, kurz halten und passende Label vergeben.
+Beschreibung auf deutsch, kurzer Titel und passende Label vergeben.
 Formatierung ist wichtig für die Lesbarkeit, passende Screenshots bei Bugs sind auch sehr hilfreich.
+Die Issues kann man auch zur Diskussion nutzen falls auf dem Weg Fragen enstehen.
 
 
 ## Code
@@ -27,6 +28,18 @@ Formatierung ist wichtig für die Lesbarkeit, passende Screenshots bei Bugs sind
 
 ## Code
 
-1. Anlegen einer Branch von main
+1. Das Issue auswählen und sich als Asignee eintragen
+2. Unter Development neue Branch anlegen
+3. Lokal Änderungen durchführen 
+4. Lokale Änderungen commiten und pushen, commit-Message bitte kurz und sinnvoll mit issue Nummmer und Bindestrich im Titel
+   Mit `git commit --amend` kann man Änderungen auf den momentanen Commit hinzufügen man muss jedoch `git push -f` benutzen um es aufs Repo zu pushen
+5. Warten bis Pipeline erfolgreich ist, wenn nicht fixen
+6. Trage einen Reviewer ein
+7. Beseitigen der Mängel und bei Schritt 5 weiter machen, neben dem Name des Reviewers ist ein Refresh-Button der ein erneutes Review auslöst
+8. Wenn alle Mängel beseitigt sind auf `development`-branch mergen
+
+## Nocode
+
+Wie bei Code nur das falls keine Dokumente erzeugt werden die im Repo landen, sonst nur Schritte 1,6,7,8
 
 `work in progress`
