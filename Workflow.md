@@ -29,7 +29,7 @@ Die Issues kann man auch zur Diskussion nutzen falls auf dem Weg Fragen enstehen
 ## Code
 
 1. Das Issue auswählen und sich als Asignee eintragen
-2. Unter Development neue Branch anlegen, als source branch development auswählen
+2. Unter Development neue Branch anlegen, als source `development`-branch auswählen
 3. Lokal Änderungen durchführen 
 4. Lokale Änderungen commiten und pushen, commit-Message bitte kurz und sinnvoll mit issue Nummmer und Bindestrich im Titel
    Mit `git commit --amend` kann man Änderungen auf den momentanen Commit hinzufügen man muss jedoch `git push -f` benutzen um es aufs Repo zu pushen
