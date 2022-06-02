@@ -44,6 +44,6 @@ Wie bei Code nur das falls keine Dokumente erzeugt werden die im Repo landen fol
 
 1. Das Issue auswählen und sich als Asignee eintragen
 2. Arbeit erledigen
-3. Um ein "Review" zu beantragen einen Kommentar verfassen mit @ and den gewünschten Reviewer. Bsp : " @Artorin
-
-`work in progress`
+3. Um ein "Review" zu beantragen einen Kommentar verfassen mit Informationen wo und was getan wurde, mit @ and den gewünschten Reviewer. Bsp : " @Artorin bitte reviewen"
+4. Mängel beseitigen und erneutes Review anfordern 
+5. Wenn der Reviewer zufrieden ist schreibt er das und das Issue kann vom Bearbeiter geschlossen werden
