@@ -29,7 +29,7 @@ Die Issues kann man auch zur Diskussion nutzen falls auf dem Weg Fragen enstehen
 ## Code
 
 1. Das Issue auswählen und sich als Asignee eintragen
-2. Unter Development neue Branch anlegen, als source `development`-branch auswählen
+2. Unter Development neue Branch anlegen, als source `development`-branch auswählen 
 3. Lokal Änderungen durchführen 
 4. Lokale Änderungen commiten und pushen, commit-Message bitte kurz und sinnvoll mit issue Nummmer und Bindestrich im Titel
    Mit `git commit --amend` kann man Änderungen auf den momentanen Commit hinzufügen man muss jedoch `git push -f` benutzen um es aufs Repo zu pushen
@@ -47,3 +47,8 @@ Wie bei Code nur das falls keine Dokumente erzeugt werden die im Repo landen fol
 3. Um ein "Review" zu beantragen einen Kommentar verfassen mit Informationen wo und was getan wurde, mit @ gewünschten Reviewer taggen. Bsp : " @Artorin bitte reviewen"
 4. Mängel beseitigen und erneutes Review anfordern 
 5. Wenn der Reviewer zufrieden ist schreibt er das und das Issue kann vom Bearbeiter geschlossen werden
+
+## Common-Conventions:
+
+- Für jeden Issue sollte es **maximal einen** Branch geben (Zuordenbarkeit)
+- Der Branchname muss dem Namen im Issue entsprechen (z.B Issue: User einfügen, Branch: user-einfuegen, feature-user-einfuegen, etc.)
